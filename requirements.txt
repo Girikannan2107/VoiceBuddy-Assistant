@@ -1,0 +1,12 @@
+torch 
+transformers 
+datasets 
+librosa 
+scikit-learn 
+evaluate 
+accelerate
+openai-whisper 
+edge-tts 
+pydub
+gTTS  
+soundfile
